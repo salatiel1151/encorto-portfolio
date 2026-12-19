@@ -1,7 +1,8 @@
 # En Corto Studio · Portfolio
 
-Portfolio en un único archivo `index.html` (CSS, JS, fuentes e imágenes incrustados) con los casos de Humarine, Watafoto Festival y Oro Itzae, galería, servicios y contacto.
+- `index.html`: portfolio en un único archivo (CSS, JS, fuentes e imágenes incrustados).
+- `logo.html`: propuesta de logo con variantes y racional.
+- `logo/`: archivos SVG del logo (marca y versión horizontal, claro/oscuro).
 
 Contenido e imágenes tomados de [encortostudio.com](https://www.encortostudio.com).
-
-Para cambiar los datos de contacto, edita `WHATSAPP` y `CORREO` dentro del `<script>` de `index.html`.
+Para cambiar el contacto, edita `WHATSAPP` y `CORREO` en el `<script>` de `index.html`.
